@@ -16,7 +16,7 @@ interface ExpenseListProps {
 }
 
 // Gerçek sheet kategori adları → ikon bileşeni
-const KATEGORI_IKON: Record<string, React.ComponentType<{ className?: string }>> = {
+const KATEGORI_IKON: Record<string, React.ComponentType<{ className?: string; style?: React.CSSProperties }>> = {
   "Asansör Bakım": Wrench,
   "Asansör Elektrik Faturası": Zap,
   "Apt. İçi Elektrik Faturası": Lightbulb,
